@@ -1,0 +1,109 @@
+*
+{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+   
+  
+
+}
+body
+{
+    
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('capiute2.jpg'); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    
+    
+
+}
+#game
+{
+    display:flex;
+    justify-content: flex-end;
+    position: relative;
+    background-image: url('uni.jpg'); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    height:500px;
+    width:900px;
+    border :1px solid black;
+    overflow: hidden;
+}
+@keyframes block
+{
+    0%{left:700px;}
+    100%{left:-40px;}
+}
+@keyframes jump {
+    0% {
+        top: 410px;
+    }
+    50% {
+        top: 150px;
+    }
+    100% {
+        top: 410px;
+    }
+}
+#character
+{
+    position:absolute;
+    height:90px;
+    width:60px;
+    background-image: url('sobolan.png'); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    left:10px;
+    bottom:10px;
+}
+.animation
+{
+    animation: jump 500ms infinite
+}
+
+
+#block
+{
+    height:50px;
+    width:60px;
+    background-image: url('covrig.png'); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    position:absolute;
+   right:30px;
+   bottom:10px;
+    animation: block 2s infinite linear;
+}
+#buca {
+    height: 100px;
+    width: 100px;
+    background-image: url('bucatarel.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute; 
+    right:10px;
+    bottom:10px;     
+}
+#gameOverScreen {
+    display: none; /* Ascuns inițial */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url('hahapierdut.jpg'); /* Înlocuiește cu imaginea ta */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 1000; /* Asigură-te că e deasupra tuturor celorlalte elemente */
+}
+
